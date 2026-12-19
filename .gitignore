@@ -1,0 +1,12 @@
+# dependencies & builds
+node_modules/
+dist/
+
+# reference repos (re-clone if needed, see README)
+vendor/
+
+# shared twin state + admin key (per machine)
+app/data/
+
+# local Claude settings
+.claude/settings.local.json
